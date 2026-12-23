@@ -41,7 +41,7 @@ node scripts/verify-evidence.ts
 - [输入矩阵](fixtures/cases.json)、[汇总及轨迹哈希](evidence/summary.json)
 - [真实命令与退出码](evidence/validation.json)、[上游40项测试记录](evidence/upstream-agent-loop.log)
 - [调用路径与源码定位](docs/source-map.md)、[架构对读](docs/comparison.md)
-- [个人复核与演示清单](docs/personal-review.md)
+- [个人复核与技术决策](docs/personal-review.md)
 
 上游测试复现：`node scripts/upstream-tests.mjs`（另需 Git；首次下载固定版本源码）。与课程实验独立，不依赖整个 monorepo 构建。这里使用 npm 发布包依赖运行上游原始测试文件；上游完整仓库 lint/typecheck 和全量测试不属于本项目已验证范围。
 
