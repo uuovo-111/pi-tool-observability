@@ -1,0 +1,23 @@
+
+> pi-tool-observability-coursework@1.0.0 test
+> node --experimental-strip-types --test test/*.test.ts
+
+✔ valid: real loop + fixed observer (2.803458ms)
+✔ missing-field: real loop + fixed observer (0.566208ms)
+✔ number-coercion: real loop + fixed observer (0.307667ms)
+✔ empty-string: real loop + fixed observer (0.273417ms)
+✔ execution-error: real loop + fixed observer (0.319084ms)
+✔ unknown-tool: real loop + fixed observer (0.180417ms)
+✔ policy-block: real loop + fixed observer (0.190875ms)
+✔ object-type: real loop + fixed observer (0.176958ms)
+✔ missing field: legacy misses failure while final event retains it (0.745709ms)
+✔ observer ignores non-final events and replay does not double count (0.206167ms)
+✔ number coercion reaches the real tool as a string (0.160125ms)
+ℹ tests 11
+ℹ suites 0
+ℹ pass 11
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 126.129792

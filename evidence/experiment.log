@@ -1,0 +1,24 @@
+
+> pi-tool-observability-coursework@1.0.0 experiment
+> node --experimental-strip-types scripts/experiment.ts
+
+┌─────────┬───────────────────┬──────────┬────────────┬────────────────┬──────────┬────────┐
+│ (index) │ fixture           │ mode     │ executions │ afterHookCalls │ observed │ errors │
+├─────────┼───────────────────┼──────────┼────────────┼────────────────┼──────────┼────────┤
+│ 0       │ 'valid'           │ 'legacy' │ 1          │ 1              │ 1        │ 0      │
+│ 1       │ 'valid'           │ 'fixed'  │ 1          │ 1              │ 1        │ 0      │
+│ 2       │ 'missing-field'   │ 'legacy' │ 0          │ 0              │ 0        │ 0      │
+│ 3       │ 'missing-field'   │ 'fixed'  │ 0          │ 0              │ 1        │ 1      │
+│ 4       │ 'number-coercion' │ 'legacy' │ 1          │ 1              │ 1        │ 0      │
+│ 5       │ 'number-coercion' │ 'fixed'  │ 1          │ 1              │ 1        │ 0      │
+│ 6       │ 'empty-string'    │ 'legacy' │ 1          │ 1              │ 1        │ 0      │
+│ 7       │ 'empty-string'    │ 'fixed'  │ 1          │ 1              │ 1        │ 0      │
+│ 8       │ 'execution-error' │ 'legacy' │ 1          │ 1              │ 1        │ 1      │
+│ 9       │ 'execution-error' │ 'fixed'  │ 1          │ 1              │ 1        │ 1      │
+│ 10      │ 'unknown-tool'    │ 'legacy' │ 0          │ 0              │ 0        │ 0      │
+│ 11      │ 'unknown-tool'    │ 'fixed'  │ 0          │ 0              │ 1        │ 1      │
+│ 12      │ 'policy-block'    │ 'legacy' │ 0          │ 0              │ 0        │ 0      │
+│ 13      │ 'policy-block'    │ 'fixed'  │ 0          │ 0              │ 1        │ 1      │
+│ 14      │ 'object-type'     │ 'legacy' │ 0          │ 0              │ 0        │ 0      │
+│ 15      │ 'object-type'     │ 'fixed'  │ 0          │ 0              │ 1        │ 1      │
+└─────────┴───────────────────┴──────────┴────────────┴────────────────┴──────────┴────────┘

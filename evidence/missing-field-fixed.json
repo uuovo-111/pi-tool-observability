@@ -1,0 +1,635 @@
+{
+  "fixture": "missing-field",
+  "mode": "fixed",
+  "executions": 0,
+  "afterHookCalls": 0,
+  "modelCalls": 2,
+  "outcomes": [
+    {
+      "toolCallId": "call-1",
+      "toolName": "echo",
+      "isError": true
+    }
+  ],
+  "events": [
+    {
+      "type": "agent_start"
+    },
+    {
+      "type": "turn_start"
+    },
+    {
+      "type": "message_start",
+      "message": {
+        "role": "system",
+        "content": "",
+        "timestamp": 1797990595949,
+        "toolsAdded": [
+          {
+            "name": "echo",
+            "description": "Return the input string",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "value": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "value"
+              ],
+              "additionalProperties": false
+            }
+          }
+        ]
+      }
+    },
+    {
+      "type": "message_end",
+      "message": {
+        "role": "system",
+        "content": "",
+        "timestamp": 1797990595949,
+        "toolsAdded": [
+          {
+            "name": "echo",
+            "description": "Return the input string",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "value": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "value"
+              ],
+              "additionalProperties": false
+            }
+          }
+        ]
+      }
+    },
+    {
+      "type": "message_start",
+      "message": {
+        "role": "user",
+        "content": "Run the fixed fixture",
+        "timestamp": 0
+      }
+    },
+    {
+      "type": "message_end",
+      "message": {
+        "role": "user",
+        "content": "Run the fixed fixture",
+        "timestamp": 0
+      }
+    },
+    {
+      "type": "message_start",
+      "message": {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "toolCall",
+            "id": "call-1",
+            "name": "echo",
+            "arguments": {}
+          }
+        ],
+        "api": "openai-responses",
+        "provider": "openai",
+        "model": "fixture-model",
+        "usage": {
+          "input": 0,
+          "output": 0,
+          "cacheRead": 0,
+          "cacheWrite": 0,
+          "totalTokens": 0,
+          "cost": {
+            "input": 0,
+            "output": 0,
+            "cacheRead": 0,
+            "cacheWrite": 0,
+            "total": 0
+          }
+        },
+        "stopReason": "toolUse",
+        "timestamp": 0,
+        "thinkingLevel": "off"
+      }
+    },
+    {
+      "type": "message_end",
+      "message": {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "toolCall",
+            "id": "call-1",
+            "name": "echo",
+            "arguments": {}
+          }
+        ],
+        "api": "openai-responses",
+        "provider": "openai",
+        "model": "fixture-model",
+        "usage": {
+          "input": 0,
+          "output": 0,
+          "cacheRead": 0,
+          "cacheWrite": 0,
+          "totalTokens": 0,
+          "cost": {
+            "input": 0,
+            "output": 0,
+            "cacheRead": 0,
+            "cacheWrite": 0,
+            "total": 0
+          }
+        },
+        "stopReason": "toolUse",
+        "timestamp": 0,
+        "thinkingLevel": "off"
+      }
+    },
+    {
+      "type": "tool_execution_start",
+      "toolCallId": "call-1",
+      "toolName": "echo",
+      "args": {}
+    },
+    {
+      "type": "tool_execution_end",
+      "toolCallId": "call-1",
+      "toolName": "echo",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "Validation failed for tool \"echo\":\n  - value: missing\n\nReceived arguments:\n{}"
+          }
+        ],
+        "details": {}
+      },
+      "isError": true
+    },
+    {
+      "type": "message_start",
+      "message": {
+        "role": "toolResult",
+        "toolCallId": "call-1",
+        "toolName": "echo",
+        "content": [
+          {
+            "type": "text",
+            "text": "Validation failed for tool \"echo\":\n  - value: missing\n\nReceived arguments:\n{}"
+          }
+        ],
+        "details": {},
+        "isError": true,
+        "timestamp": 1797990595949
+      }
+    },
+    {
+      "type": "message_end",
+      "message": {
+        "role": "toolResult",
+        "toolCallId": "call-1",
+        "toolName": "echo",
+        "content": [
+          {
+            "type": "text",
+            "text": "Validation failed for tool \"echo\":\n  - value: missing\n\nReceived arguments:\n{}"
+          }
+        ],
+        "details": {},
+        "isError": true,
+        "timestamp": 1797990595949
+      }
+    },
+    {
+      "type": "turn_end",
+      "message": {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "toolCall",
+            "id": "call-1",
+            "name": "echo",
+            "arguments": {}
+          }
+        ],
+        "api": "openai-responses",
+        "provider": "openai",
+        "model": "fixture-model",
+        "usage": {
+          "input": 0,
+          "output": 0,
+          "cacheRead": 0,
+          "cacheWrite": 0,
+          "totalTokens": 0,
+          "cost": {
+            "input": 0,
+            "output": 0,
+            "cacheRead": 0,
+            "cacheWrite": 0,
+            "total": 0
+          }
+        },
+        "stopReason": "toolUse",
+        "timestamp": 0,
+        "thinkingLevel": "off"
+      },
+      "toolResults": [
+        {
+          "role": "toolResult",
+          "toolCallId": "call-1",
+          "toolName": "echo",
+          "content": [
+            {
+              "type": "text",
+              "text": "Validation failed for tool \"echo\":\n  - value: missing\n\nReceived arguments:\n{}"
+            }
+          ],
+          "details": {},
+          "isError": true,
+          "timestamp": 1797990595949
+        }
+      ]
+    },
+    {
+      "type": "turn_start"
+    },
+    {
+      "type": "message_start",
+      "message": {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "fixture complete"
+          }
+        ],
+        "api": "openai-responses",
+        "provider": "openai",
+        "model": "fixture-model",
+        "usage": {
+          "input": 0,
+          "output": 0,
+          "cacheRead": 0,
+          "cacheWrite": 0,
+          "totalTokens": 0,
+          "cost": {
+            "input": 0,
+            "output": 0,
+            "cacheRead": 0,
+            "cacheWrite": 0,
+            "total": 0
+          }
+        },
+        "stopReason": "stop",
+        "timestamp": 0,
+        "thinkingLevel": "off"
+      }
+    },
+    {
+      "type": "message_end",
+      "message": {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "fixture complete"
+          }
+        ],
+        "api": "openai-responses",
+        "provider": "openai",
+        "model": "fixture-model",
+        "usage": {
+          "input": 0,
+          "output": 0,
+          "cacheRead": 0,
+          "cacheWrite": 0,
+          "totalTokens": 0,
+          "cost": {
+            "input": 0,
+            "output": 0,
+            "cacheRead": 0,
+            "cacheWrite": 0,
+            "total": 0
+          }
+        },
+        "stopReason": "stop",
+        "timestamp": 0,
+        "thinkingLevel": "off"
+      }
+    },
+    {
+      "type": "turn_end",
+      "message": {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "fixture complete"
+          }
+        ],
+        "api": "openai-responses",
+        "provider": "openai",
+        "model": "fixture-model",
+        "usage": {
+          "input": 0,
+          "output": 0,
+          "cacheRead": 0,
+          "cacheWrite": 0,
+          "totalTokens": 0,
+          "cost": {
+            "input": 0,
+            "output": 0,
+            "cacheRead": 0,
+            "cacheWrite": 0,
+            "total": 0
+          }
+        },
+        "stopReason": "stop",
+        "timestamp": 0,
+        "thinkingLevel": "off"
+      },
+      "toolResults": []
+    },
+    {
+      "type": "agent_end",
+      "messages": [
+        {
+          "role": "system",
+          "content": "",
+          "timestamp": 1797990595949,
+          "toolsAdded": [
+            {
+              "name": "echo",
+              "description": "Return the input string",
+              "parameters": {
+                "type": "object",
+                "properties": {
+                  "value": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "value"
+                ],
+                "additionalProperties": false
+              }
+            }
+          ]
+        },
+        {
+          "role": "user",
+          "content": "Run the fixed fixture",
+          "timestamp": 0
+        },
+        {
+          "role": "assistant",
+          "content": [
+            {
+              "type": "toolCall",
+              "id": "call-1",
+              "name": "echo",
+              "arguments": {}
+            }
+          ],
+          "api": "openai-responses",
+          "provider": "openai",
+          "model": "fixture-model",
+          "usage": {
+            "input": 0,
+            "output": 0,
+            "cacheRead": 0,
+            "cacheWrite": 0,
+            "totalTokens": 0,
+            "cost": {
+              "input": 0,
+              "output": 0,
+              "cacheRead": 0,
+              "cacheWrite": 0,
+              "total": 0
+            }
+          },
+          "stopReason": "toolUse",
+          "timestamp": 0,
+          "thinkingLevel": "off"
+        },
+        {
+          "role": "toolResult",
+          "toolCallId": "call-1",
+          "toolName": "echo",
+          "content": [
+            {
+              "type": "text",
+              "text": "Validation failed for tool \"echo\":\n  - value: missing\n\nReceived arguments:\n{}"
+            }
+          ],
+          "details": {},
+          "isError": true,
+          "timestamp": 1797990595949
+        },
+        {
+          "role": "assistant",
+          "content": [
+            {
+              "type": "text",
+              "text": "fixture complete"
+            }
+          ],
+          "api": "openai-responses",
+          "provider": "openai",
+          "model": "fixture-model",
+          "usage": {
+            "input": 0,
+            "output": 0,
+            "cacheRead": 0,
+            "cacheWrite": 0,
+            "totalTokens": 0,
+            "cost": {
+              "input": 0,
+              "output": 0,
+              "cacheRead": 0,
+              "cacheWrite": 0,
+              "total": 0
+            }
+          },
+          "stopReason": "stop",
+          "timestamp": 0,
+          "thinkingLevel": "off"
+        }
+      ]
+    }
+  ],
+  "messages": [
+    {
+      "role": "system",
+      "content": "",
+      "timestamp": 1797990595949,
+      "toolsAdded": [
+        {
+          "name": "echo",
+          "description": "Return the input string",
+          "parameters": {
+            "type": "object",
+            "properties": {
+              "value": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "value"
+            ],
+            "additionalProperties": false
+          }
+        }
+      ]
+    },
+    {
+      "role": "user",
+      "content": "Run the fixed fixture",
+      "timestamp": 0
+    },
+    {
+      "role": "assistant",
+      "content": [
+        {
+          "type": "toolCall",
+          "id": "call-1",
+          "name": "echo",
+          "arguments": {}
+        }
+      ],
+      "api": "openai-responses",
+      "provider": "openai",
+      "model": "fixture-model",
+      "usage": {
+        "input": 0,
+        "output": 0,
+        "cacheRead": 0,
+        "cacheWrite": 0,
+        "totalTokens": 0,
+        "cost": {
+          "input": 0,
+          "output": 0,
+          "cacheRead": 0,
+          "cacheWrite": 0,
+          "total": 0
+        }
+      },
+      "stopReason": "toolUse",
+      "timestamp": 0,
+      "thinkingLevel": "off"
+    },
+    {
+      "role": "toolResult",
+      "toolCallId": "call-1",
+      "toolName": "echo",
+      "content": [
+        {
+          "type": "text",
+          "text": "Validation failed for tool \"echo\":\n  - value: missing\n\nReceived arguments:\n{}"
+        }
+      ],
+      "details": {},
+      "isError": true,
+      "timestamp": 1797990595949
+    },
+    {
+      "role": "assistant",
+      "content": [
+        {
+          "type": "text",
+          "text": "fixture complete"
+        }
+      ],
+      "api": "openai-responses",
+      "provider": "openai",
+      "model": "fixture-model",
+      "usage": {
+        "input": 0,
+        "output": 0,
+        "cacheRead": 0,
+        "cacheWrite": 0,
+        "totalTokens": 0,
+        "cost": {
+          "input": 0,
+          "output": 0,
+          "cacheRead": 0,
+          "cacheWrite": 0,
+          "total": 0
+        }
+      },
+      "stopReason": "stop",
+      "timestamp": 0,
+      "thinkingLevel": "off"
+    }
+  ],
+  "modelInputs": [
+    [
+      {
+        "role": "user",
+        "content": "Run the fixed fixture",
+        "timestamp": 0
+      }
+    ],
+    [
+      {
+        "role": "user",
+        "content": "Run the fixed fixture",
+        "timestamp": 0
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "toolCall",
+            "id": "call-1",
+            "name": "echo",
+            "arguments": {}
+          }
+        ],
+        "api": "openai-responses",
+        "provider": "openai",
+        "model": "fixture-model",
+        "usage": {
+          "input": 0,
+          "output": 0,
+          "cacheRead": 0,
+          "cacheWrite": 0,
+          "totalTokens": 0,
+          "cost": {
+            "input": 0,
+            "output": 0,
+            "cacheRead": 0,
+            "cacheWrite": 0,
+            "total": 0
+          }
+        },
+        "stopReason": "toolUse",
+        "timestamp": 0,
+        "thinkingLevel": "off"
+      },
+      {
+        "role": "toolResult",
+        "toolCallId": "call-1",
+        "toolName": "echo",
+        "content": [
+          {
+            "type": "text",
+            "text": "Validation failed for tool \"echo\":\n  - value: missing\n\nReceived arguments:\n{}"
+          }
+        ],
+        "details": {},
+        "isError": true,
+        "timestamp": 1797990595949
+      }
+    ]
+  ]
+}

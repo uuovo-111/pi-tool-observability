@@ -1,0 +1,38 @@
+[
+  {
+    "name": "typecheck",
+    "command": "npm run check",
+    "exitCode": 0,
+    "expectedExitCode": 0
+  },
+  {
+    "name": "regression",
+    "command": "npm test",
+    "exitCode": 0,
+    "expectedExitCode": 0
+  },
+  {
+    "name": "red-reproduction",
+    "command": "node scripts/red-reproduction.ts",
+    "exitCode": 1,
+    "expectedExitCode": 1
+  },
+  {
+    "name": "experiment",
+    "command": "npm run experiment",
+    "exitCode": 0,
+    "expectedExitCode": 0
+  },
+  {
+    "name": "hash-verification",
+    "command": "node scripts/verify-evidence.ts",
+    "exitCode": 0,
+    "expectedExitCode": 0
+  },
+  {
+    "name": "upstream-agent-loop",
+    "command": "vitest run --config work/pi-upstream-vitest.config.mts",
+    "exitCode": 0,
+    "expectedExitCode": 0
+  }
+]

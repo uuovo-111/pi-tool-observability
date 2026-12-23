@@ -1,0 +1,162 @@
+[
+  {
+    "fixture": "valid",
+    "mode": "legacy",
+    "executions": 1,
+    "afterHookCalls": 1,
+    "observed": 1,
+    "errors": 0,
+    "trace": "evidence/valid-legacy.json",
+    "sha256": "2615e568f5d2de9ed9303f78dd1c67666598ecabac3bef0d580d89cb7b0a43ec"
+  },
+  {
+    "fixture": "valid",
+    "mode": "fixed",
+    "executions": 1,
+    "afterHookCalls": 1,
+    "observed": 1,
+    "errors": 0,
+    "trace": "evidence/valid-fixed.json",
+    "sha256": "8b9348bccd73932175c4467353bf0cea8b31b052f4d172d9a6435cfde4163a41"
+  },
+  {
+    "fixture": "missing-field",
+    "mode": "legacy",
+    "executions": 0,
+    "afterHookCalls": 0,
+    "observed": 0,
+    "errors": 0,
+    "trace": "evidence/missing-field-legacy.json",
+    "sha256": "3eef1409a505f3ce82d13a64accdc5881765afa595c10a0f8caec4966255aec2"
+  },
+  {
+    "fixture": "missing-field",
+    "mode": "fixed",
+    "executions": 0,
+    "afterHookCalls": 0,
+    "observed": 1,
+    "errors": 1,
+    "trace": "evidence/missing-field-fixed.json",
+    "sha256": "b0c96adaa72e07de42ec9d75ebbbd14c3e8767c691e9bb319b011bed64762821"
+  },
+  {
+    "fixture": "number-coercion",
+    "mode": "legacy",
+    "executions": 1,
+    "afterHookCalls": 1,
+    "observed": 1,
+    "errors": 0,
+    "trace": "evidence/number-coercion-legacy.json",
+    "sha256": "b911334364252da03e278cd32e68f221349c06a29914423151be73e8be583f5f"
+  },
+  {
+    "fixture": "number-coercion",
+    "mode": "fixed",
+    "executions": 1,
+    "afterHookCalls": 1,
+    "observed": 1,
+    "errors": 0,
+    "trace": "evidence/number-coercion-fixed.json",
+    "sha256": "29a35a404e7e9638c095ab758d0399b2cbd93bd745b233e535ad79b826e02baa"
+  },
+  {
+    "fixture": "empty-string",
+    "mode": "legacy",
+    "executions": 1,
+    "afterHookCalls": 1,
+    "observed": 1,
+    "errors": 0,
+    "trace": "evidence/empty-string-legacy.json",
+    "sha256": "5f7d6a9b0198352e9238c94530c23555cf2b58b999b20045e8548349e48f7c7c"
+  },
+  {
+    "fixture": "empty-string",
+    "mode": "fixed",
+    "executions": 1,
+    "afterHookCalls": 1,
+    "observed": 1,
+    "errors": 0,
+    "trace": "evidence/empty-string-fixed.json",
+    "sha256": "551a67f70947b950424eaff8d31ba567df1862cc3a044ac8e5eb404a811faf79"
+  },
+  {
+    "fixture": "execution-error",
+    "mode": "legacy",
+    "executions": 1,
+    "afterHookCalls": 1,
+    "observed": 1,
+    "errors": 1,
+    "trace": "evidence/execution-error-legacy.json",
+    "sha256": "0357d1111b0490cac8c9256f946da2db007767a1a6fc5c6b6ee9b86d6a9def8d"
+  },
+  {
+    "fixture": "execution-error",
+    "mode": "fixed",
+    "executions": 1,
+    "afterHookCalls": 1,
+    "observed": 1,
+    "errors": 1,
+    "trace": "evidence/execution-error-fixed.json",
+    "sha256": "8a0fe743a855ab67e546a59c7a44d2b5c303c3f3ccd20ca14dbd3cfaa72969c3"
+  },
+  {
+    "fixture": "unknown-tool",
+    "mode": "legacy",
+    "executions": 0,
+    "afterHookCalls": 0,
+    "observed": 0,
+    "errors": 0,
+    "trace": "evidence/unknown-tool-legacy.json",
+    "sha256": "d259d7464ce400d2163c2d8c36e17f0fe77fc3fe24822e67df111ab40e604150"
+  },
+  {
+    "fixture": "unknown-tool",
+    "mode": "fixed",
+    "executions": 0,
+    "afterHookCalls": 0,
+    "observed": 1,
+    "errors": 1,
+    "trace": "evidence/unknown-tool-fixed.json",
+    "sha256": "c790414060645f29a979f35e72cb46ef0d71b14c18bab44df4dedf468763c194"
+  },
+  {
+    "fixture": "policy-block",
+    "mode": "legacy",
+    "executions": 0,
+    "afterHookCalls": 0,
+    "observed": 0,
+    "errors": 0,
+    "trace": "evidence/policy-block-legacy.json",
+    "sha256": "3e2a876f7febe493121a91e1e3186c19e3aa232cfea3bd82b1a5fb4fd8066e95"
+  },
+  {
+    "fixture": "policy-block",
+    "mode": "fixed",
+    "executions": 0,
+    "afterHookCalls": 0,
+    "observed": 1,
+    "errors": 1,
+    "trace": "evidence/policy-block-fixed.json",
+    "sha256": "7213ed8b3233fa5586350bc68e024a3cc30e2cc7e0e3f167c8808737e3a2e651"
+  },
+  {
+    "fixture": "object-type",
+    "mode": "legacy",
+    "executions": 0,
+    "afterHookCalls": 0,
+    "observed": 0,
+    "errors": 0,
+    "trace": "evidence/object-type-legacy.json",
+    "sha256": "957e202029a34388bd15faff3fd934adcdfca1c78fc7be971e75d1672c1dc3ab"
+  },
+  {
+    "fixture": "object-type",
+    "mode": "fixed",
+    "executions": 0,
+    "afterHookCalls": 0,
+    "observed": 1,
+    "errors": 1,
+    "trace": "evidence/object-type-fixed.json",
+    "sha256": "2477cfc204b7050d9c5b385c147dba9b698e298ab4dc4705c2bca12e224d3d93"
+  }
+]

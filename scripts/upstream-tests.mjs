@@ -1,0 +1,14 @@
+import { execFileSync } from 'node:child_process';
+import { mkdirSync, existsSync, symlinkSync, writeFileSync } from 'node:fs';
+import { resolve } from 'node:path';
+const root = resolve(import.meta.dirname, '..');
+const work = resolve(root, '.upstream');
+mkdirSync(work, { recursive: true });
+const repo = resolve(work, 'pi');
+if (!existsSync(repo)) execFileSync('git', ['clone','--depth','1','--branch','v1.6.0','https://github.com/earendil-works/pi.git',repo], {stdio:'inherit'});
+const sha = execFileSync('git',['-C',repo,'rev-parse','HEAD'],{encoding:'utf8'}).trim();
+if (sha !== 'faac585884ae2c013a6b1400f3e9e77f10b34bac') throw new Error(`Unexpected Pi commit: ${sha}`);
+if (!existsSync(resolve(repo,'node_modules'))) symlinkSync(resolve(root,'node_modules'),resolve(repo,'node_modules'),'dir');
+const config = resolve(work,'vitest.config.mts');
+writeFileSync(config, `export default {test:{include:[${JSON.stringify(resolve(repo,'packages/agent/test/agent-loop.test.ts'))}],environment:'node',testTimeout:30000}};\n`);
+execFileSync(process.execPath,[resolve(root,'node_modules/vitest/dist/cli.js'),'run','--config',config],{cwd:root,stdio:'inherit'});

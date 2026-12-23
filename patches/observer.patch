@@ -1,0 +1,18 @@
+--- a/application-observer.ts
++++ b/application-observer.ts
+@@ -1,10 +1,9 @@
+ export class ToolObserver {
+   readonly outcomes = new Map<string, Outcome>();
+-  afterToolCall = async (context: AfterToolCallContext): Promise<undefined> => {
+-    this.outcomes.set(context.toolCall.id, {
+-      toolCallId: context.toolCall.id, toolName: context.toolCall.name, isError: context.isError,
++  onEvent(event: AgentEvent): void {
++    if (event.type !== 'tool_execution_end') return;
++    this.outcomes.set(event.toolCallId, {
++      toolCallId: event.toolCallId, toolName: event.toolName, isError: event.isError,
+     });
+-    return undefined;
+-  };
++  }
+ }
+-

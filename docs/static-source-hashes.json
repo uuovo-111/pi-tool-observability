@@ -1,0 +1,17 @@
+[
+  {
+    "file": "openclaw-service.ts",
+    "sha256": "7f4636d0f9a98ce78cdb4cc737c010dfa67e1189d21b84ecf4d56843ac16f5a7",
+    "bytes": 9832
+  },
+  {
+    "file": "dsh-index.ts",
+    "sha256": "e5be58314b69006a32f84e008656bad0ef01f0db37c8ade00245baaede0f1fe8",
+    "bytes": 37167
+  },
+  {
+    "file": "dsh-resume.ts",
+    "sha256": "90fce1f292e53a35ebea7a9d703aec57dbbd88cff9c649f6fdd7739cad518e35",
+    "bytes": 72367
+  }
+]

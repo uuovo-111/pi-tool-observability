@@ -1,0 +1,11 @@
+{
+  "project": "Pi tool validation observability coursework",
+  "course": "2026秋季 大语言模型与应用实践 L6 178–194页",
+  "upstream": {"repository":"https://github.com/earendil-works/pi", "tag":"v1.6.0", "commit":"faac585884ae2c013a6b1400f3e9e77f10b34bac"},
+  "runtime": {"node":"v26.0.0", "npm":"11.12.1", "platform":"darwin"},
+  "executionDateLocal":"2026-12-23",
+  "model": "in-process deterministic fixture; no external model API",
+  "scope": "application observer, real published Pi 1.6.0 loop",
+  "evidence": {"cases":8,"runs":16,"regressionTests":11,"upstreamAgentLoopTests":40},
+  "limits": ["No full monorepo validation", "No real-provider or CLI session recovery test", "OpenClaw and DSH comparisons are static only", "Historical Claude Code analysis text not supplied", "Personal demonstration and self-score pending user review"]
+}

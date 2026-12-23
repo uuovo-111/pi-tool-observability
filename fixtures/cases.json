@@ -1,0 +1,69 @@
+[
+  {
+    "name": "valid",
+    "args": {
+      "value": "hello"
+    },
+    "expectedExecutions": 1,
+    "expectedError": false
+  },
+  {
+    "name": "missing-field",
+    "args": {},
+    "expectedExecutions": 0,
+    "expectedError": true
+  },
+  {
+    "name": "number-coercion",
+    "args": {
+      "value": 42
+    },
+    "expectedExecutions": 1,
+    "expectedError": false
+  },
+  {
+    "name": "empty-string",
+    "args": {
+      "value": ""
+    },
+    "expectedExecutions": 1,
+    "expectedError": false
+  },
+  {
+    "name": "execution-error",
+    "args": {
+      "value": "hello"
+    },
+    "throwInTool": true,
+    "expectedExecutions": 1,
+    "expectedError": true
+  },
+  {
+    "name": "unknown-tool",
+    "args": {
+      "value": "hello"
+    },
+    "toolName": "absent",
+    "expectedExecutions": 0,
+    "expectedError": true
+  },
+  {
+    "name": "policy-block",
+    "args": {
+      "value": "hello"
+    },
+    "block": true,
+    "expectedExecutions": 0,
+    "expectedError": true
+  },
+  {
+    "name": "object-type",
+    "args": {
+      "value": {
+        "nested": true
+      }
+    },
+    "expectedExecutions": 0,
+    "expectedError": true
+  }
+]
